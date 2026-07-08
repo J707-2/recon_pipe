@@ -1,0 +1,5 @@
+theHarvester
+jq
+dnsx
+httpx
+gowitness
